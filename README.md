@@ -26,6 +26,25 @@
 
 ---
 
+## Screenshots
+
+### Home Screen
+![Home Screen](docs/screenshots/home.png)
+
+### Part A — Roots of Non-linear Equations (3-Method Compare & Log-Scale Error Plot)
+![Part A: Roots Comparison](docs/screenshots/roots.png)
+
+### Part B — Linear Systems (Doolittle LU Decomposition, Verification & Multi-RHS Reuse)
+![Part B: Linear Systems LU](docs/screenshots/linear.png)
+
+### Part C — Numerical Integration (Trapezoidal vs. Simpson's, Shaded Area & Error vs. n)
+![Part C: Numerical Integration](docs/screenshots/integration.png)
+
+### Part D — Regression / Least Squares (Best Model Auto-Ranking & Curve Overlay)
+![Part D: Regression Best Model](docs/screenshots/regression.png)
+
+---
+
 ## Features & Numerical Parts
 
 | Part | Topic | Implemented Methods & Capabilities |
