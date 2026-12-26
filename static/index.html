@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numerical Treatment Studio — Python Web App</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brand-home">
+        <span class="brand-badge">PY</span>
+        <span>Numerical Treatment Studio</span>
+      </div>
+      <nav class="nav-tabs" aria-label="Primary Navigation">
+        <button class="nav-btn active" data-section="home">Home</button>
+        <button class="nav-btn" data-section="roots">A. Roots</button>
+        <button class="nav-btn" data-section="linear">B. Linear Systems</button>
+        <button class="nav-btn" data-section="integration">C. Integration</button>
+        <button class="nav-btn" data-section="regression">D. Regression</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="section-home" class="section-view active">
+      <div class="hero">
+        <h1>Numerical Treatment — Python Web Application</h1>
+        <p>
+          All numerical algorithms from Labs 1–6 implemented 100% from scratch in pure Python,
+          served through an interactive web interface with step-by-step tables, condition checks,
+          method comparisons, and live charts.
+        </p>
+        <div class="hero-pills">
+          <span class="pill">100% Pure Python Backend</span>
+          <span class="pill">Step-by-Step Lab Tables</span>
+          <span class="pill">Failure &amp; Condition Detection</span>
+          <span class="pill">Ready Lab 1–6 Examples</span>
+        </div>
+      </div>
+
+      <div class="home-grid">
+        <article class="topic-card" data-goto="roots">
+          <div>
+            <div class="topic-tag">Part A · Labs 1 &amp; 2</div>
+            <h2>Roots of Non-linear Equations</h2>
+            <p>Bisection, Newton-Raphson, Secant, Integer Sign-Change Scanner, and 3-Method Comparison on a log scale.</p>
+            <ul class="topic-list">
+              <li>Bisection &amp; Interval Scanner</li>
+              <li>Newton-Raphson (auto or manual f′)</li>
+              <li>Secant Method</li>
+              <li>3-Method Compare + Log-Scale Plot</li>
+            </ul>
+          </div>
+          <button class="btn btn-primary">Open Roots Solver →</button>
+        </article>
+
+        <article class="topic-card teal" data-goto="linear">
+          <div>
+            <div class="topic-tag">Part B · Labs 3 &amp; 4</div>
+            <h2>Linear Systems (A·X = b)</h2>
+            <p>Diagonal dominance check &amp; auto-reorder, Jacobi vs Seidel, and Doolittle LU with row swap &amp; 3-RHS reuse.</p>
+            <ul class="topic-list">
+              <li>Diagonal Dominance Checker &amp; Reorder</li>
+              <li>Gauss-Jacobi &amp; Gauss-Seidel + Compare</li>
+              <li>Doolittle LU with Row Swap &amp; Verification</li>
+              <li>Reuse L &amp; U across 3 Right-Hand Sides</li>
+            </ul>
+          </div>
+          <button class="btn btn-teal">Open Linear Systems →</button>
+        </article>
+
+        <article class="topic-card amber" data-goto="integration">
+          <div>
+            <div class="topic-tag">Part C · Lab 5</div>
+            <h2>Numerical Integration</h2>
+            <p>Composite Trapezoidal and Simpson's rules for functions or tabulated equally-spaced data.</p>
+            <ul class="topic-list">
+              <li>Composite Trapezoidal Rule</li>
+              <li>Composite Simpson's Rule (even-n check)</li>
+              <li>Tabulated Data Mode (equal-spacing check)</li>
+              <li>Compare Both Rules &amp; Error vs n Chart</li>
+            </ul>
+          </div>
+          <button class="btn btn-amber">Open Integration →</button>
+        </article>
+
+        <article class="topic-card coral" data-goto="regression">
+          <div>
+            <div class="topic-tag">Part D · Lab 6</div>
+            <h2>Regression (Least Squares)</h2>
+            <p>Linear, Exponential, Power, Quadratic (using our Python Part B LU solver), Prediction, and Best Model ranking.</p>
+            <ul class="topic-list">
+              <li>Linear, Exponential &amp; Power (Ln linearised)</li>
+              <li>Quadratic (solved via our Part B LU Solver)</li>
+              <li>Prediction Box, SSE &amp; R² Score</li>
+              <li>Best Model Auto-Ranking &amp; Curve Overlay</li>
+            </ul>
+          </div>
+          <button class="btn btn-primary">Open Regression →</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="section-roots" class="section-view"></section>
+    <section id="section-linear" class="section-view"></section>
+    <section id="section-integration" class="section-view"></section>
+    <section id="section-regression" class="section-view"></section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/rootsUI.js"></script>
+  <script src="js/linearUI.js"></script>
+  <script src="js/integrationUI.js"></script>
+  <script src="js/regressionUI.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
