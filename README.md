@@ -13,6 +13,8 @@
 
 ---
 
+![Solving a root, a linear system, an integral and a regression](docs/demo.gif)
+
 ## Overview
 
 **Numerical Treatment Studio** turns every hand-solved numerical analysis lab into working software. Users enter a mathematical function, matrix system, integral, or experimental dataset through a clean web interface, choose a method (or compare methods side-by-side), and immediately inspect:
